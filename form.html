@@ -1,0 +1,28 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<title>Simple Form Validation </title>
+</head>
+<body>
+<form onsubmit="return validateForm()">
+<input type="text id="name" placeholder="Enter Name"><br><br>
+<input type="text id="email" placeholder="Enter Email"><br><br>
+<input type="text id="password" placeholder="Enter Password"><br><br>
+<button type="submit">Submit</button>
+</form>
+<script>
+function validateForm(){
+let name=documentgetElementById("name").value;
+let email=documentgetElementById("email").value;
+let password=documentgetElementById("password").value;
+
+if(name===""||email===""||password==="");
+{
+	alert("All fields are required");
+	return false;
+}
+	return true; 
+}
+</script>
+</body>
+</html>
